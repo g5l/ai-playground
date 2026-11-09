@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+checkpoints/
+*.gguf
+logs/
+tools/
+merged/
+OVERVIEW.md
+.idea/
