@@ -1,0 +1,50 @@
+{"text": "These wireless earbuds sound amazing and the battery lasts all day. Best purchase this year.", "expected": {"product": "wireless earbuds", "sentiment": "positive", "issues": []}}
+{"text": "The laptop is beautiful, but the battery dies after two hours.", "expected": {"product": "laptop", "sentiment": "mixed", "issues": ["battery"]}}
+{"text": "A cafeteira chegou com a caixa amassada e uma semana atrasada. Pelo menos o café fica ótimo.", "expected": {"product": "cafeteira", "sentiment": "mixed", "issues": ["packaging", "delivery"]}}
+{"text": "Tênis muito confortável, mas a forma é pequena, tive que trocar por um número maior.", "expected": {"product": "tênis", "sentiment": "mixed", "issues": ["size_fit"]}}
+{"text": "Overpriced for what it is. The phone case cracked within a week.", "expected": {"product": "phone case", "sentiment": "negative", "issues": ["price", "quality"]}}
+{"text": "Customer support never answered my emails about the broken blender.", "expected": {"product": "blender", "sentiment": "negative", "issues": ["customer_service", "quality"]}}
+{"text": "O fone de ouvido é barato e funciona muito bem. Recomendo!", "expected": {"product": "fone de ouvido", "sentiment": "positive", "issues": []}}
+{"text": "The robot vacuum keeps getting stuck and takes forever to clean one room.", "expected": {"product": "robot vacuum", "sentiment": "negative", "issues": ["performance"]}}
+{"text": "Smartwatch lindo, mas a bateria não dura nem um dia.", "expected": {"product": "smartwatch", "sentiment": "mixed", "issues": ["battery"]}}
+{"text": "Delivered two days early and perfectly packed. The desk lamp is great.", "expected": {"product": "desk lamp", "sentiment": "positive", "issues": []}}
+{"text": "A jaqueta ficou enorme, mesmo pedindo o tamanho de sempre. A qualidade do tecido é boa.", "expected": {"product": "jaqueta", "sentiment": "mixed", "issues": ["size_fit"]}}
+{"text": "The gaming mouse is way too expensive and the scroll wheel broke after a month.", "expected": {"product": "gaming mouse", "sentiment": "negative", "issues": ["price", "quality"]}}
+{"text": "A impressora funciona, mas o suporte demorou duas semanas para responder uma dúvida simples.", "expected": {"product": "impressora", "sentiment": "mixed", "issues": ["customer_service"]}}
+{"text": "This tablet is slow, apps take ages to open.", "expected": {"product": "tablet", "sentiment": "negative", "issues": ["performance"]}}
+{"text": "The box was torn and the backpack inside was dirty.", "expected": {"product": "backpack", "sentiment": "negative", "issues": ["packaging", "quality"]}}
+{"text": "Chegou rápido, bem embalado, e a air fryer é excelente.", "expected": {"product": "air fryer", "sentiment": "positive", "issues": []}}
+{"text": "Good keyboard, nice feel. A bit pricey though.", "expected": {"product": "keyboard", "sentiment": "mixed", "issues": ["price"]}}
+{"text": "O carregador portátil perde a carga em poucas horas, mesmo parado na gaveta.", "expected": {"product": "carregador portátil", "sentiment": "negative", "issues": ["battery"]}}
+{"text": "Shipping took a month. When the monitor finally arrived it worked fine.", "expected": {"product": "monitor", "sentiment": "mixed", "issues": ["delivery"]}}
+{"text": "Que decepção. A mochila rasgou na primeira semana e o vendedor não respondeu.", "expected": {"product": "mochila", "sentiment": "negative", "issues": ["quality", "customer_service"]}}
+{"text": "Absolutely love this electric toothbrush. Charge lasts three weeks.", "expected": {"product": "electric toothbrush", "sentiment": "positive", "issues": []}}
+{"text": "The jeans run small, I had to return them for a bigger size.", "expected": {"product": "jeans", "sentiment": "negative", "issues": ["size_fit"]}}
+{"text": "Notebook rápido, tela linda, vale cada centavo.", "expected": {"product": "notebook", "sentiment": "positive", "issues": []}}
+{"text": "The smart speaker drops the Wi-Fi connection every few hours and the assistant is slow to respond.", "expected": {"product": "smart speaker", "sentiment": "negative", "issues": ["performance"]}}
+{"text": "O preço subiu muito desde a última compra, mas o shampoo continua ótimo.", "expected": {"product": "shampoo", "sentiment": "mixed", "issues": ["price"]}}
+{"text": "Arrived late and the package was soaking wet. The book itself was fine.", "expected": {"product": "book", "sentiment": "mixed", "issues": ["delivery", "packaging"]}}
+{"text": "A bicicleta é boa, mas o atendimento foi péssimo quando precisei trocar o banco.", "expected": {"product": "bicicleta", "sentiment": "mixed", "issues": ["customer_service"]}}
+{"text": "Cheap, sturdy and does exactly what it says. Great kettle.", "expected": {"product": "kettle", "sentiment": "positive", "issues": []}}
+{"text": "The camera takes blurry photos in low light and the battery drains fast.", "expected": {"product": "camera", "sentiment": "negative", "issues": ["performance", "battery"]}}
+{"text": "A cadeira de escritório é confortável, mas a costura soltou em dois meses.", "expected": {"product": "cadeira de escritório", "sentiment": "mixed", "issues": ["quality"]}}
+{"text": "Customer service helped me set up the router in five minutes. Impressed!", "expected": {"product": "router", "sentiment": "positive", "issues": []}}
+{"text": "O celular trava toda hora e é caro demais para o que oferece.", "expected": {"product": "celular", "sentiment": "negative", "issues": ["performance", "price"]}}
+{"text": "The dress is gorgeous but the sizing chart is wrong, it was too tight.", "expected": {"product": "dress", "sentiment": "mixed", "issues": ["size_fit"]}}
+{"text": "O pedido da panela demorou 20 dias e ninguém do suporte me deu informação.", "expected": {"product": "panela", "sentiment": "negative", "issues": ["delivery", "customer_service"]}}
+{"text": "Solid build, quiet motor, worth the money. This fan is perfect.", "expected": {"product": "fan", "sentiment": "positive", "issues": []}}
+{"text": "The e-reader screen scratched easily and the box it came in was crushed.", "expected": {"product": "e-reader", "sentiment": "negative", "issues": ["quality", "packaging"]}}
+{"text": "Gostei do perfume, mas o frasco veio vazando na caixa.", "expected": {"product": "perfume", "sentiment": "mixed", "issues": ["packaging"]}}
+{"text": "Battery life on this drone is only 10 minutes. Otherwise it flies great.", "expected": {"product": "drone", "sentiment": "mixed", "issues": ["battery"]}}
+{"text": "Mouse sem fio excelente, a pilha dura meses.", "expected": {"product": "mouse sem fio", "sentiment": "positive", "issues": []}}
+{"text": "Too expensive and too slow. Returning this smartwatch.", "expected": {"product": "smartwatch", "sentiment": "negative", "issues": ["price", "performance"]}}
+{"text": "A calça serviu perfeitamente e o tecido é ótimo.", "expected": {"product": "calça", "sentiment": "positive", "issues": []}}
+{"text": "The TV arrived with a cracked screen because the box had no padding.", "expected": {"product": "tv", "sentiment": "negative", "issues": ["packaging"]}}
+{"text": "Fone com cancelamento de ruído muito bom, porém a bateria acaba rápido e custou caro.", "expected": {"product": "fone com cancelamento de ruído", "sentiment": "mixed", "issues": ["battery", "price"]}}
+{"text": "Seller ignored my refund request for two weeks. The lamp also flickers.", "expected": {"product": "lamp", "sentiment": "negative", "issues": ["customer_service", "quality"]}}
+{"text": "Chegou antes do prazo. O liquidificador é potente e fácil de limpar.", "expected": {"product": "liquidificador", "sentiment": "positive", "issues": []}}
+{"text": "The running shoes are comfortable, but they wore out after only 100 km.", "expected": {"product": "running shoes", "sentiment": "mixed", "issues": ["quality"]}}
+{"text": "O tablet é lento para abrir qualquer aplicativo e a bateria não segura carga.", "expected": {"product": "tablet", "sentiment": "negative", "issues": ["performance", "battery"]}}
+{"text": "Fits perfectly, looks great, and was cheaper than in the store. Love this jacket.", "expected": {"product": "jacket", "sentiment": "positive", "issues": []}}
+{"text": "A geladeira faz um barulho alto e o técnico da assistência nunca apareceu.", "expected": {"product": "geladeira", "sentiment": "negative", "issues": ["quality", "customer_service"]}}
+{"text": "Quick delivery, but the vacuum cleaner loses suction after five minutes.", "expected": {"product": "vacuum cleaner", "sentiment": "mixed", "issues": ["performance"]}}
