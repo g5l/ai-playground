@@ -1,0 +1,11 @@
+{
+  "model": "qwen3:0.6b",
+  "examples": 50,
+  "valid_json_%": 100.0,
+  "valid_schema_%": 94.0,
+  "product_%": 84.0,
+  "sentiment_%": 72.0,
+  "issues_exact_%": 48.0,
+  "issues_f1": 0.456,
+  "fully_correct_%": 32.0
+}
